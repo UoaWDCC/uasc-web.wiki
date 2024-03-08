@@ -1,0 +1,19 @@
+## Issue Creation
+
+Anyone may create tickets for any bugs or features. Make sure the appropriate templates are used and as much detail is given so that the developer picking it up (might be you!) has enough background.
+
+## Branch names
+
+Apart from development not related to any issue, create a branch and name it as the following: `<issue-number>_<relevant-name>`. **Note:** keep the name appropriate to the issue (exceptions are made for super funny names).
+
+## Pull requests
+
+Changes made must be done through a pull request. This is so we can run required workflows that ensure overall health of tests and code style. *NO approvals are required* so please use your best judgement and know that it is in your best interest to seek reviews where possible. 
+
+Pull requests are also in place so that critical errors introduced by changes can be reverted.
+
+## Code review
+
+*Anyone* is welcome (and encouraged) to review code. However, be mindful of the following:
+- Be respectful 
+- Do not *change request* for *nits* (small non-breaking suggestions)   
