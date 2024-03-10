@@ -35,5 +35,6 @@ Yarn
 REST API
 - [Layered architecture](https://www.ibm.com/topics/three-tier-architecture)
 - [MVC architecture](https://www.geeksforgeeks.org/mvc-framework-introduction/)
+- [HTTP Methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
 
