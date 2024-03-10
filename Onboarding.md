@@ -15,12 +15,23 @@ If you are using VS Code run `yarn vsc-setup` which will install ESLint and Pret
 
 We are using **yarn workspaces** so if you want to (run all these commands from the root if possible):
 
-**Add any packages:**
+### **Add any packages:**
 
 - To add to the client (frontend) run `yarn workspace client add <package-name> <--dev>(if dev dependency)`
 - To add to the server (backend) run `yarn workspace server add <package-name> <--dev>(if dev dependency)`
 
-**Run the dev environment:**
+### **Setting up secrets:**
+
+These are configurations required to run the application. The files you need are (exact file names):
+- `server/.firebase/service-account.json`
+- `server/.env`
+- `client/.env` 
+
+See the templates at the bottom of the page for the env file setup.
+
+**IMPORTANT:** They are called *secrets* for a reason! So, if you need them, please contact any of the 2024 contributors, and they should be shared through something like [privnote](https://privnote.com/). 
+
+### **Run the dev environment:**
 
 - Start client (frontend) run `yarn dev-client`
 - Start server (backend) run `yarn dev-server`
@@ -38,7 +49,9 @@ We make use of `openapi-typescript` to create types for the frontend (based on `
 
 **Note:** this is automatically handled when running the dev commands
 
-## Testing
+## Automated Testing
+
+### Jest 
 
 Testing is handled with jest and tests should be written where possible
 
@@ -46,9 +59,25 @@ Testing is handled with jest and tests should be written where possible
 
 - To test everyting in backend run `yarn workspace server test` (IMPORTANT if you do not have firebase emulator running!)
 
-- To test everyting in frontend run `yarn test-client` (TODO: fix naming haha)
+- To test everything in frontend run `yarn test-client` (TODO: fix naming haha)
 
-## Emulators
+### Storybook
+
+To start storybook, run `yarn storybook`.
+
+## Manual testing
+
+Make sure the DEV environment variable is set to something in `server/.env`, unless there is something you absolutely have to test on prod, then you may temporarily comment it out using `#`.
+
+### Generate tokens
+
+When testing the REST API [bearer](https://swagger.io/docs/specification/authentication/bearer-authentication/) authentication is required. The Swagger UI (at localhost:8000/api-docs) has an authentication option.
+![image](https://github.com/UoaWDCC/uasc-web/assets/100653148/ba4bbf9c-b011-479e-ad92-09b42ae64a99)
+![image](https://github.com/UoaWDCC/uasc-web/assets/100653148/6b642b38-d3dc-4e6b-95e3-bc0fde6562cb)
+
+To get a token, run `yarn workspace server token <firebase-uid>` where `<firebase-uid>` is the user id of the user you want to sign in as (you can obtain from firebase console). Alternatively set the `USER_ID` key in `server/.env`.
+
+## Automated testing
 
 Don't play around with the prod DB during development. Make sure you have firebase cli installed globally with `npm install -g firebase-tools` and run `firebase emulators:start`. Both the server and client should be running using the same config. This is also important when writing integration tests for the backend.
 
@@ -67,4 +96,5 @@ VITE_BACKEND_BASE_URL=
 ```
 DEV=
 GOOGLE_APPLICATION_CREDENTIALS = .firebase/service-account.json
+USER_ID=
 ```
