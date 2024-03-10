@@ -17,3 +17,22 @@ Pull requests are also in place so that critical errors introduced by changes ca
 *Anyone* is welcome (and encouraged) to review code. However, be mindful of the following:
 - Be respectful 
 - Do not *change request* for *nits* (small non-breaking suggestions)   
+
+## Testing
+
+### Client
+
+Anything that renders on the screen need to be developed using Storybook. This is so we can build modular components and aren't bogged down by side effects and a slow dev loop of running the whole page. This can be done by creating files with the `*.story.tsx` naming scheme.
+
+### Server
+
+Unit tests need to be written for *most* logic that does not involve data fetching
+
+Integration tests **must** be written for:
+- Services in the business layer
+- Services in the data layer
+
+**Super Optional**: It is also recommended to write tests for API endpoints using supertest (time consuming).
+
+Make sure all tests follow the `*.test.ts*` naming scheme.
+ 
