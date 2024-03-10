@@ -37,4 +37,7 @@ REST API
 - [MVC architecture](https://www.geeksforgeeks.org/mvc-framework-introduction/)
 - [HTTP Methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
+## Architecture
+**Note**: Contact bcho892@aucklanduni.ac.nz if you want edit access to this diagram.
+![UASC Architecture](https://github.com/UoaWDCC/uasc-web/assets/100653148/aee15ed0-36c4-43f3-855f-bf6e6fdaef4d)
 
