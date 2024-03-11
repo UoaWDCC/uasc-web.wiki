@@ -41,3 +41,6 @@ REST API
 **Note**: Contact bcho892@aucklanduni.ac.nz if you want edit access to this diagram.
 ![UASC Architecture](https://github.com/UoaWDCC/uasc-web/assets/100653148/aee15ed0-36c4-43f3-855f-bf6e6fdaef4d)
 
+## No-Nos
+
+- Don't import anything outside the directory you are working in (i.e if you are in `server` do not import modules from `client` using relative paths)
