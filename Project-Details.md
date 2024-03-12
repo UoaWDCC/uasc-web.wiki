@@ -1,7 +1,8 @@
 ## Tech Stack and recommended docs:
 
 - React (google it)
-   - [Sweet state for state management](https://atlassian.github.io/react-sweet-state/)
+   - [React Query for server state management](https://tanstack.com/query/latest/docs/framework/react/guides/queries)
+   - [Sweet state for client state management](https://atlassian.github.io/react-sweet-state/)
    - [Storybook for isolated development and self-documenting code](https://storybook.js.org/tutorials/intro-to-storybook/react/en/simple-component/)
 - Express (google it)
    - [tsoa](https://tsoa-community.github.io/docs/getting-started.html)
