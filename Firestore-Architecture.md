@@ -23,7 +23,7 @@ After a user signs up through the web app, extra information will be populated t
 | university           | 'UoA' or string or undefined | 'Waikato'                  |
 | student_id           | string or undefined          | 123456789                  |
 | returning            | boolean                      | true                       |
-| university_year      | boolean                      | true                       |
+| university_year      | string                       | "2nd" or "Graduate"        |
 
 ## `bookings` collection
 
