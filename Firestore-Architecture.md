@@ -4,30 +4,52 @@ We use [Firestore](https://firebase.google.com/docs/firestore) to manage the dat
 
 After a user signs up through the web app, extra information will be populated through this collection on top of the Firebase [User](https://firebase.google.com/docs/auth/users) object.
 
-| **Field**          | **Type**  | **Example Value**          |
-| ------------------ | --------- | -------------------------- |
-| date_of_birth      | timestamp | 1 January 1970 at 00:00:00 |
-| does_freestyle     | boolean   | true                       |
-| does_racing        | boolean   | false                      |
-| does_ski           | boolean   | true                       |
-| emergency_name     | string    | Jane Doe                   |
-| emergency_phone    | string    | 123 456 789                |
-| emergency_relation | string    | Friend                     |
-| first_name         | string    | John                       |
-| last_name          | string    | Doe                        |
-| membership         | string    | "admin" or "member"        |
+| **Field**            | **Type**                     | **Example Value**          |
+| -------------------- | ---------------------------- | -------------------------- |
+| date_of_birth        | timestamp                    | 1 January 1970 at 00:00:00 |
+| does_freestyle       | boolean                      | true                       |
+| does_racing          | boolean                      | false                      |
+| does_snowboarding    | boolean                      | false                      |
+| does_ski             | boolean                      | true                       |
+| gender               | string                       | female                     |
+| emergency_name       | string                       | Jane Doe                   |
+| emergency_phone      | string                       | 123 456 789                |
+| emergency_relation   | string                       | Friend                     |
+| first_name           | string                       | John                       |
+| last_name            | string                       | Doe                        |
+| membership           | string                       | "admin" or "member""       |
+| dietary requirements | string                       | "no dairy"                 |
+| faculty              | string or undefined          | Engineering                |
+| university           | 'UoA' or string or undefined | 'Waikato'                  |
+| student_id           | string or undefined          | 123456789                  |
+| returning            | boolean                      | true                       |
+| university_year      | boolean                      | true                       |
 
-## `demographics` collection
+## `bookings` collection
 
-Users may contain metadata which is not strictly necessary and may be optionally entered by them. This collection tracks this information.
+This manages the link between users and booking IDs
 
-| **Field**       | **Type** | **Example Value** |
-| --------------- | -------- | ----------------- |
-| faculty         | string   | Engineering       |
-| gender          | string   | female            |
-| second_faculty  | string   | Software          |
-| student_id      | string   | 123456789         |
-| university_year | string   | 3rd               |
+| **Field**       | **Type**  | **Example Value**                   |
+| --------------- | --------- | ----------------------------------- |
+| user_id         | reference | /users/lVsOjAp06AfD6atT8bnrVEpcdcg2 |
+| booking_slot_id | reference | /booking_slot/sddsdsdsds            |
+
+Times of timestamps should be set to midnight.
+
+## `booking_slot` collection
+
+The times that are available for the users to book
+
+| **Field**       | **Type**  | **Example Value** |
+| --------------- | --------- | ----------------- |
+| price_id        | string    | stripe format     |
+| display_price   | number    | 50                |
+| name            | string    |                   |
+| description     | string    |                   |
+| start_date      | timestamp |                   |
+| end_date        | timestamp |                   |
+| max_bookings    | number    | 30                |
+| remaining_spots | number    | 20                |
 
 ## `requests` collection
 
@@ -72,17 +94,6 @@ differ (i.e., the amount of days in the booking does not change).
 
 Because Firebase does not have a timestamp without time, ensure that time is set to midnight.
 
-## `bookings` collection
-
-This manages the link between users and booking IDs
-
-| **Field**    | **Type**  | **Example Value**                   |
-| ------------ | --------- | ----------------------------------- |
-| user_id      | reference | /users/lVsOjAp06AfD6atT8bnrVEpcdcg2 |
-| booking_slot | reference | /booking_slot/sddsdsdsds            |
-
-Times of timestamps should be set to midnight.
-
 ## `booking_changes` collection
 
 This manages any changes that have happened to a specific booking.
@@ -99,18 +110,3 @@ applied to a booking.
 | new_check_out | timestamp | 27-07-2023                     |
 
 Times of timestamps should be set to midnight.
-
-## `booking_slot` collection
-
-The times that are available for the users to book
-
-| **Field**       | **Type**  | **Example Value** |
-| --------------- | --------- | ----------------- |
-| price_id        | string    | stripe format     |
-| display_price   | number    | 50                |
-| name            | string    |                   |
-| description     | string    |                   |
-| start_date      | timestamp |                   |
-| end_date        | timestamp |                   |
-| max_bookings    | number    | 30                |
-| remaining_spots | number    | 20                |
