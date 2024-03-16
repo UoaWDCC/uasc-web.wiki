@@ -42,7 +42,8 @@ The times that are available for the users to book
 
 | **Field**       | **Type**  | **Example Value** |
 | --------------- | --------- | ----------------- |
-| price_id        | string    | stripe format     |
+| product_id      | string    | stripe format     |
+| active          | boolean   | true              |
 | display_price   | number    | 50                |
 | name            | string    |                   |
 | description     | string    |                   |
