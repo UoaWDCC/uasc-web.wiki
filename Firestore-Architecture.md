@@ -107,6 +107,7 @@ The times that are available for the users to book
 | **Field**       | **Type**  | **Example Value** |
 | --------------- | --------- | ----------------- |
 | price_id        | string    | stripe format     |
+| display_price   | number    | 50                |
 | name            | string    |                   |
 | description     | string    |                   |
 | start_date      | timestamp |                   |
