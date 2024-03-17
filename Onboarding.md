@@ -2,6 +2,8 @@ If you are going to be developing, this is the right place to start.
 
 ## Getting Started
 
+To clone repo, run `git clone https://github.com/UoaWDCC/uasc-web.git`. Make sure you have [git](installed)
+
 **We are using Node version 20.0.0** 
 For your sanity please install NVM (node version manager). 
 - [Windows](https://github.com/coreybutler/nvm-windows/releases)
@@ -9,7 +11,7 @@ For your sanity please install NVM (node version manager).
 
 Then: `nvm install 20.0.0` followed by `nvm use 20.0.0`
 
-To begin, run `yarn` at the root (the directory this `README.md` is in). This will install all the dependencies used for this project. If you don't have yarn run `npm install -g yarn` from anywhere
+To begin, run `yarn` at the root (the directory the big `README.md` is in). This will install all the dependencies used for this project. If you don't have yarn run `npm install -g yarn` from anywhere
 
 If you are using VS Code run `yarn vsc-setup` which will install ESLint and Prettier. Other environments like nvim please refer to relevant documentation to set this up. Setting up auto formatting is recommended (for VSC: `File > Preferences > Settings > Text Editor > Formatting`)
 
