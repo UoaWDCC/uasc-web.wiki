@@ -84,6 +84,8 @@ To get a token, run `yarn workspace server token <firebase-uid>` where `<firebas
 
 ## ENV File format
 
+You will have to create a file called `.env` in both the `/client` and `/server` directories. Paste the relevant templates in and obtain the secrets.
+
 **Client**:
 
 ```
