@@ -2,6 +2,8 @@
 
 Anyone may create tickets for any bugs or features. Make sure the appropriate templates are used and as much detail is given so that the developer picking it up (might be you!) has enough background.
 
+Please create it on the [project board](https://github.com/orgs/UoaWDCC/projects/34)
+
 ## Branch names
 
 Apart from development not related to any issue, create a branch and name it as the following: `<issue-number>_<relevant-name>`. **Note:** keep the name appropriate to the issue (exceptions are made for super funny names).
