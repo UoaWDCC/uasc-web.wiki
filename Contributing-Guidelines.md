@@ -63,4 +63,14 @@ Integration tests should generally be written for:
 
 Make sure all tests follow the `*.test.ts*` naming scheme.
 Mocks should use the `*.mock.ts` naming scheme.
+
+## Useful git commands
+
+- `git reset --hard head<~N>` if you messed up completely and want to start again from N commits back (WILL DESTROY ALL YOUR CURRENT WORK)
+- `git reset --soft head<~N>` if you messed up your commits and want to keep your work but go back N commits
+- `git merge origin master` if you want to merge in master without checking out master
+- `git commit -a -m "<message>" --no-verify` to skip pre commit checks (**note:** only use if you aren't going to be pushing anytime soon)
+- `git checkout -b <branch-name>` create and checkout branch
+- `git branch -d <branch-name>` deletes a branch **locally**
+- `git remote prune origin` updates and removes deleted remote branches (the ones on this repo)
  
