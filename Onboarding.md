@@ -62,6 +62,10 @@ Testing is handled with jest and tests should be written where possible
 
 - To test everything in frontend run `yarn test-client` (TODO: fix naming haha)
 
+### Emulators
+
+Don't play around with the prod DB during development. Make sure you have firebase cli installed globally with `npm install -g firebase-tools` and run `firebase emulators:start`. Both the server and client should be running using the same config. This is also important when writing integration tests for the backend.
+
 ### Storybook
 
 To start storybook, run `yarn storybook`.
@@ -77,10 +81,6 @@ When testing the REST API [bearer](https://swagger.io/docs/specification/authent
 ![image](https://github.com/UoaWDCC/uasc-web/assets/100653148/6b642b38-d3dc-4e6b-95e3-bc0fde6562cb)
 
 To get a token, run `yarn workspace server token <firebase-uid>` where `<firebase-uid>` is the user id of the user you want to sign in as (you can obtain from firebase console). Alternatively set the `USER_ID` key in `server/.env`.
-
-## Automated testing
-
-Don't play around with the prod DB during development. Make sure you have firebase cli installed globally with `npm install -g firebase-tools` and run `firebase emulators:start`. Both the server and client should be running using the same config. This is also important when writing integration tests for the backend.
 
 ## ENV File format
 
