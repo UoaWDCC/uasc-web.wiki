@@ -6,6 +6,11 @@ Anyone may create tickets for any bugs or features. Make sure the appropriate te
 
 Apart from development not related to any issue, create a branch and name it as the following: `<issue-number>_<relevant-name>`. **Note:** keep the name appropriate to the issue (exceptions are made for super funny names).
 
+recommended workflow for creating a new branch:
+1. `git checkout master`
+2. `git pull`
+3. `git checkout -b <branch name>`
+
 ## Pull requests
 
 Changes made must be done through a pull request. This is so we can run required workflows that ensure overall health of tests and code style. *NO approvals are required* so please use your best judgement and know that it is in your best interest to seek reviews where possible. 
@@ -22,17 +27,38 @@ Pull requests are also in place so that critical errors introduced by changes ca
 
 ### Client
 
-Anything that renders on the screen need to be developed using Storybook. This is so we can build modular components and aren't bogged down by side effects and a slow dev loop of running the whole page. This can be done by creating files with the `*.story.tsx` naming scheme.
+Anything that renders on the screen needs to be developed using Storybook. This is so we can build modular components and aren't bogged down by side effects and a slow dev loop of running the whole page. This can be done by creating files with the `*.story.tsx` naming scheme. For an example of how to write a story (taken from [official docs](https://storybook.js.org/docs/get-started/setup))
+
+```tsx
+import type { Meta, StoryObj } from '@storybook/react';
+
+import { YourComponent } from './YourComponent';
+
+//👇 This default export determines where your story goes in the story list
+const meta: Meta<typeof YourComponent> = {
+  component: YourComponent,
+};
+
+export default meta;
+type Story = StoryObj<typeof YourComponent>;
+
+export const FirstStory: Story = {
+  args: {
+    //👇 The args you need here will depend on your component
+  },
+};
+```
 
 ### Server
 
 Unit tests need to be written for *most* logic that does not involve data fetching
 
-Integration tests **must** be written for:
+Integration tests should generally be written for:
 - Services in the business layer
 - Services in the data layer
 
 **Super Optional**: It is also recommended to write tests for API endpoints using supertest (time consuming).
 
 Make sure all tests follow the `*.test.ts*` naming scheme.
+Mocks should use the `*.mock.ts` naming scheme.
  
