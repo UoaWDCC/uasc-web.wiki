@@ -25,7 +25,6 @@ We are using **yarn workspaces** so if you want to (run all these commands from 
 ### **Setting up secrets:**
 
 These are configurations required to run the application. The files you need are (exact file names):
-- `server/.firebase/service-account.json`
 - `server/.env`
 - `client/.env` 
 
