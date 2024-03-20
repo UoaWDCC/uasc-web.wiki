@@ -60,9 +60,9 @@ Testing is handled with jest and tests should be written where possible
 
 - To test everything, run `yarn test`. Otherwise find the relative path of the file to test use `npx jest <file-name>`.
 
-- To test everyting in backend run `yarn workspace server test` (IMPORTANT if you do not have firebase emulator running!)
+- To test everything in backend run `yarn test-server` (IMPORTANT if you do not have firebase emulator running!)
 
-- To test everything in frontend run `yarn test-client` (TODO: fix naming haha)
+- To test everything in frontend run `yarn test-client` 
 
 ### Emulators
 
@@ -82,7 +82,7 @@ When testing the REST API [bearer](https://swagger.io/docs/specification/authent
 ![image](https://github.com/UoaWDCC/uasc-web/assets/100653148/ba4bbf9c-b011-479e-ad92-09b42ae64a99)
 ![image](https://github.com/UoaWDCC/uasc-web/assets/100653148/6b642b38-d3dc-4e6b-95e3-bc0fde6562cb)
 
-To get a token, run `yarn workspace server token <firebase-uid>` where `<firebase-uid>` is the user id of the user you want to sign in as (you can obtain from firebase console). Alternatively set the `USER_ID` key in `server/.env`.
+To get a token, run `yarn workspace server token <firebase-uid>` where `<firebase-uid>` is the user id of the user you want to sign in as (you can obtain from firebase console for the *staging* instance). Alternatively set the `USER_ID` key in `server/.env`.
 
 ## ENV File format
 
