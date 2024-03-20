@@ -11,7 +11,10 @@ For your sanity please install NVM (node version manager).
 
 Then: `nvm install 20.0.0` followed by `nvm use 20.0.0`
 
-To begin, run `yarn` at the root (the directory the big `README.md` is in). This will install all the dependencies used for this project. If you don't have yarn [follow these instructions](https://yarnpkg.com/getting-started/install)
+To begin, run `yarn` at the root (the directory the big `README.md` is in). This will install all the dependencies used for this project. If you don't have yarn run:
+1. `npm install -g corepack`
+2. `corepack enable`
+3. `corepack use yarn@*`
 
 If you are using VS Code run `yarn vsc-setup` which will install ESLint and Prettier. Other environments like nvim please refer to relevant documentation to set this up. Setting up auto formatting is recommended (for VSC: `File > Preferences > Settings > Text Editor > Formatting`)
 
