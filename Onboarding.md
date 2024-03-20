@@ -104,7 +104,7 @@ VITE_BACKEND_BASE_URL=http://localhost:8000/
 **Server**:
 
 ```
-DEV=
+DEV=TRUE
 GOOGLE_SERVICE_ACCOUNT_JSON=
 USER_ID=
 ```
