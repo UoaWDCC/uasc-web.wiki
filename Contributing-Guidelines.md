@@ -64,8 +64,17 @@ Integration tests should generally be written for:
 Make sure all tests follow the `*.test.ts*` naming scheme.
 Mocks should use the `*.mock.ts` naming scheme.
 
-## Useful git commands
+## Generated files merge conflicts
 
+I would suggest (someone could make a script): 
+1. `git fetch origin master:master` (update master to latest)
+2. `git merge master`
+3. Run codegen commands
+4. `git commit -a -m "fix merge conflicts"`
+5. Push
+
+## Useful git commands
+- `git checkout <branch> <file-path>` to restore a file to the version on the specified branch
 - `git reset --hard head<~N>` if you messed up completely and want to start again from N commits back (WILL DESTROY ALL YOUR CURRENT WORK)
 - `git reset --soft head<~N>` if you messed up your commits and want to keep your work but go back N commits
 - `git merge origin master` if you want to merge in master without checking out master
