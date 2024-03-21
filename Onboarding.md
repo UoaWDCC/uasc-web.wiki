@@ -34,7 +34,34 @@ See the templates at the bottom of the page for the env file setup.
 
 **IMPORTANT:** They are called *secrets* for a reason! So, if you need them, please contact any of the 2024 contributors, and they should be shared through something like [privnote](https://privnote.com/). 
 
+### ENV File format
+
+You will have to create a file called `.env` in both the `/client` and `/server` directories. Paste the relevant templates in and obtain the secrets.
+
+**Client**:
+
+```
+VITE_FIREBASE_API_KEY=
+VITE_FIREBASE_AUTH_DOMAIN=
+VITE_FIREBASE_PROJECT_ID=
+VITE_FIREBASE_STORAGE_BUCKET=
+VITE_FIREBASE_MESSAGING_SENDER_ID=
+VITE_FIREBASE_APP_ID=
+VITE_ENV=
+VITE_BACKEND_BASE_URL=http://localhost:8000/
+```
+
+**Server**:
+
+```
+DEV=TRUE
+GOOGLE_SERVICE_ACCOUNT_JSON=
+USER_ID=
+```
+
 ### **Run the dev environment:**
+
+*Note that you should have set up environment variables already*
 
 - Start client (frontend) run `yarn dev-client`
 - Start server (backend) run `yarn dev-server`
@@ -84,27 +111,3 @@ When testing the REST API [bearer](https://swagger.io/docs/specification/authent
 
 To get a token, run `yarn workspace server token <firebase-uid>` where `<firebase-uid>` is the user id of the user you want to sign in as (you can obtain from firebase console for the *staging* instance). Alternatively set the `USER_ID` key in `server/.env`.
 
-## ENV File format
-
-You will have to create a file called `.env` in both the `/client` and `/server` directories. Paste the relevant templates in and obtain the secrets.
-
-**Client**:
-
-```
-VITE_FIREBASE_API_KEY=
-VITE_FIREBASE_AUTH_DOMAIN=
-VITE_FIREBASE_PROJECT_ID=
-VITE_FIREBASE_STORAGE_BUCKET=
-VITE_FIREBASE_MESSAGING_SENDER_ID=
-VITE_FIREBASE_APP_ID=
-VITE_ENV=
-VITE_BACKEND_BASE_URL=http://localhost:8000/
-```
-
-**Server**:
-
-```
-DEV=TRUE
-GOOGLE_SERVICE_ACCOUNT_JSON=
-USER_ID=
-```
