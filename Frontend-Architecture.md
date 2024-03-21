@@ -1,0 +1,1 @@
+We are using the [CRA (Create React App)](https://create-react-app.dev/) workflow for React. This is supplemented with OpenAPI fetch as our fetch client, with React Query to manage server state, as well as sweet state for client side state. Styling is to be done using tailwind CSS.
