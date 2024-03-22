@@ -27,7 +27,7 @@ Pull requests are also in place so that critical errors introduced by changes ca
 
 ### Merging
 
-It is the best idea for the feature lead (the one who did most of the work on a PR) to merge the PR, as merge credit makes it, so you are the first to contact about the changes introduced. In other words you'll be blamed first 😄 
+It is the best idea for the feature lead (the one who did most of the work on a PR) to merge the PR, as merge credit makes you the first contact about the changes introduced. In other words, you'll be blamed first if something goes wrong 😄 
 
 ## Testing
 
