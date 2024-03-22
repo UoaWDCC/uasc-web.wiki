@@ -19,11 +19,15 @@ Changes made must be done through a pull request. This is so we can run required
 
 Pull requests are also in place so that critical errors introduced by changes can be reverted.
 
-## Code review
+### Code review
 
 *Anyone* is welcome (and encouraged) to review code. However, be mindful of the following:
 - Be respectful 
 - Do not *change request* for *nits* (small non-breaking suggestions)   
+
+### Merging
+
+It is the best idea for the feature lead (the one who did most of the work on a PR) to merge the PR, as merge credit makes it, so you are the first to contact about the changes introduced. In other words you'll be blamed first 😄 
 
 ## Testing
 
