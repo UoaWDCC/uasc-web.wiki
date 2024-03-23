@@ -1,0 +1,19 @@
+We may need to mock some resources in cases that we do not want to continuously make network requests (such as in the case of stripe).
+
+## Stripe Example
+
+https://stackoverflow.com/a/72482906
+```
+jest.mock('stripe', () => {
+  const stripe = jest.requireActual('stripe');
+  jest.spyOn(stripe.resources.Customers.prototype, 'create')
+    .mockImplementation(() => (
+      Promise.resolve({id: 'stripe-test-id'})
+    ));
+  return stripe;
+})
+```
+
+## Firebase Emulators
+
+We can use the emulator for firestore (the database), but it doesn't seem to play nicely with auth (as of writing)
