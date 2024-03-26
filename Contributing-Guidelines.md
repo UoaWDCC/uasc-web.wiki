@@ -15,7 +15,7 @@ recommended workflow for creating a new branch:
 
 ## Pull requests
 
-Changes to `master` made must be done through a pull request (this is enforced). This is so we can run required workflows that ensure overall health of tests and code style and also so that critical errors introduced by changes can be reverted. *NO approvals are required* so please use your best judgement and know that it is in your best interest to seek reviews where possible. 
+Changes to `master` made must be done through a pull request (this is enforced). This is so we can run required workflows that ensure overall health of tests and code style and also so that critical errors introduced by changes can be reverted. *ONE approval is required* so please use your best judgement and know that it is in your best interest to seek reviews where possible. 
 
 ### Code review
 
