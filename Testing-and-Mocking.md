@@ -17,3 +17,5 @@ jest.mock('stripe', () => {
 ## Firebase Emulators
 
 We can use the emulator for firestore (the database), but it doesn't seem to play nicely with auth (as of writing)
+
+use `yarn firestore-test "jest <file name>"` to run a test that requires firestore. Note that file name should be the name not a path
