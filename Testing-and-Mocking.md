@@ -19,3 +19,9 @@ jest.mock('stripe', () => {
 We can use the emulator for firestore (the database), but it doesn't seem to play nicely with auth (as of writing)
 
 use `yarn firestore-test "jest <file name>"` to run a test that requires firestore. Note that file name should be the name not a path
+
+## Stripe Webhook
+
+For local testing, ensure that your .env file has a STRIPE_LOCAL key, which stores the stripe local webhook key for testing purposes.
+
+Follow the current [link](https://docs.stripe.com/webhooks#test-webhook) for local testing.
