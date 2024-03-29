@@ -75,6 +75,11 @@ I would suggest (someone could make a script):
 4. `git commit -a -m "fix merge conflicts"`
 5. Push
 
+## Packages (important)
+
+Make sure that you install the packages in the appropriate workspace and DO NOT use npm to install. Refer to [onboarding](https://github.com/UoaWDCC/uasc-web/wiki/onboarding).
+
+
 ## Useful git commands
 - `git checkout <branch> <file-path>` to restore a file to the version on the specified branch
 - `git reset --hard head<~N>` if you messed up completely and want to start again from N commits back (WILL DESTROY ALL YOUR CURRENT WORK)
