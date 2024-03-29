@@ -33,6 +33,8 @@ This manages the link between users and booking IDs
 | --------------- | --------- | ----------------------------------- |
 | user_id         | reference | /users/lVsOjAp06AfD6atT8bnrVEpcdcg2 |
 | booking_slot_id | reference | /booking_slot/sddsdsdsds            |
+| stripe_payment_id | string| 'asddsdsddsd'           |
+
 
 Times of timestamps should be set to midnight.
 
