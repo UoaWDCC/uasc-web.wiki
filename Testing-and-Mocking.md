@@ -22,6 +22,6 @@ use `yarn firestore-test "jest <file name>"` to run a test that requires firesto
 
 ## Stripe Webhook
 
-For local testing, ensure that your .env file has a `STRIPE_LOCAL` key, which stores the stripe local webhook key for testing purposes.
+For local testing, ensure that your .env file has a `STRIPE_LOCAL` or `STRIPE_API_SECRET` key, which stores the stripe local webhook key for testing purposes.
 
 Follow the current [link](https://docs.stripe.com/webhooks#test-webhook) for local testing.
