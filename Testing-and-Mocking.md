@@ -16,9 +16,9 @@ jest.mock('stripe', () => {
 
 ## Firebase Emulators
 
-We can use the emulator for firestore (the database), but it doesn't seem to play nicely with auth (as of writing)
+We can use the emulator for firebase when doing jest testing, but prefer to play with staging instance if testing manually
 
-use `yarn firestore-test "jest <file name>"` to run a test that requires firestore. Note that file name should be the name not a path
+use `yarn firebase-test "jest <file name>"` to run a test that requires firestore or firebase auth. Note that file name should be the name not a path
 
 ## Stripe Webhook
 
