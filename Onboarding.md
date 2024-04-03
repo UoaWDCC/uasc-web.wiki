@@ -95,7 +95,7 @@ Testing is handled with jest and tests should be written where possible
 
 ### Emulators
 
-Don't play around with the prod DB during development. Make sure you have firebase cli installed globally with `npm install -g firebase-tools` and run `firebase emulators:start`. Both the server and client should be running using the same config. This is also important when writing integration tests for the backend.
+Make sure you have firebase cli installed globally with `npm install -g firebase-tools` and run `firebase emulators:start`. For our case we will not be using the emulators much (we have a staging project) but `yarn firebase-test` requires the emulators installed.
 
 ### Storybook
 
