@@ -2,20 +2,22 @@ If you are going to be developing, this is the right place to start.
 
 ## Getting Started
 
-To clone repo, run `git clone https://github.com/UoaWDCC/uasc-web.git`. Make sure you have [git](installed)
+### Cloning the repository
+To clone repo, run `git clone https://github.com/UoaWDCC/uasc-web.git`. Make sure you have [git](https://git-scm.com) installed (check by running `git --version` in a terminal).
 
-**We are using Node version 20.0.0** 
-For your sanity please install NVM (node version manager). 
-- [Windows](https://github.com/coreybutler/nvm-windows/releases)
-- Mac/Linux: `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash`
+### Installing node and yarn
+**We are using Node version 20.0.0**
 
-Then: `nvm install 20.0.0` followed by `nvm use 20.0.0`
+It is recommended to use [volta](https://volta.sh) to manage your Node and Yarn version. Install it with:
+- [Windows](https://docs.volta.sh/guide/getting-started#windows-installation)
+- Mac/Linux/WSL: `curl https://get.volta.sh | bash`
 
-To begin, run `yarn` at the root (the directory the big `README.md` is in). This will install all the dependencies used for this project. If you don't have yarn run:
-1. `npm install -g corepack` 
-2. `corepack enable`
+Volta will automatically install the correct `node` and `yarn` version when you use it.
 
-If you are using VS Code run `yarn vsc-setup` which will install ESLint and Prettier. Other environments like nvim please refer to relevant documentation to set this up. Setting up auto formatting is recommended (for VSC: `File > Preferences > Settings > Text Editor > Formatting`)
+### Setting up the codebase
+To begin setting up the repository, run `yarn` at the root (the directory that contains `README.md`). This will install all the dependencies used for this project.
+
+If you are using VS Code run `yarn vsc-setup` which will install the ESLint and Prettier vscode extensions. Other environments like nvim please refer to relevant documentation to set this up. Setting up auto formatting is recommended (for VSC: `File > Preferences > Settings > Text Editor > Formatting`)
 
 We are using **yarn workspaces** so if you want to (run all these commands from the root if possible):
 
