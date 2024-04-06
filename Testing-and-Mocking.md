@@ -47,5 +47,7 @@ stripe trigger checkout.session.completed --add checkout_session:metadata.type=m
 Testing with invalid `metadata` and `client_reference_id` will result in different HTTP error codes. 
 
 To create a UID to test with, head to https://console.firebase.google.com/ and login.
+
 Go into the UASC project. Build->Authentication->Add user. Enter an email and password. Copy the User ID. 
+
 Head over to Firebase Database->Data->Click the `users` collection->Add document->Set the Document ID as the UID and add a field called "membership" set it to "guest". 
