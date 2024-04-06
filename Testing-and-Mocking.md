@@ -20,8 +20,32 @@ We can use the emulator for firebase when doing jest testing, but prefer to play
 
 use `yarn firebase-test "jest <file name>"` to run a test that requires firestore or firebase auth. Note that file name should be the name not a path
 
-## Stripe Webhook
+## Stripe webhook testing
 
 For local testing, ensure that your .env file has a `STRIPE_LOCAL` or `STRIPE_API_SECRET` key, which stores the stripe local webhook key for testing purposes.
 
 Follow the current [link](https://docs.stripe.com/webhooks#test-webhook) for local testing.
+Make sure you have Stripe CLI installed.
+
+Initial steps to setup stripe:
+```
+stripe login
+```
+In three seperate terminals:
+```
+yarn dev-server
+```
+Terminal two:
+```
+stripe listen --forward-to localhost:8000/webhook
+```
+Terminal three
+```
+stripe trigger checkout.session.completed --add checkout_session:metadata.type=membership --add checkout_session:client_reference_id=REFERENCE_ID_HERE
+```
+
+Testing with invalid `metadata` and `client_reference_id` will result in different HTTP error codes. 
+
+To create a UID to test with, head to https://console.firebase.google.com/ and login.
+Go into the UASC project. Build->Authentication->Add user. Enter an email and password. Copy the User ID. 
+Head over to Firebase Database->Data->Click the `users` collection->Add document->Set the Document ID as the UID and add a field called "membership" set it to "guest". 
