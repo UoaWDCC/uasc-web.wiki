@@ -35,7 +35,7 @@ In three seperate terminals:
 ```
 yarn dev-server
 ```
-Terminal two:
+Terminal two: After running this command, make sure you copy the secret and add it to `.env` under `STRIPE_LOCAL`
 ```
 stripe listen --forward-to localhost:8000/webhook
 ```
