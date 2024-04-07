@@ -68,9 +68,9 @@ USER_ID=
 - Start client (frontend) run `yarn dev-client`
 - Start server (backend) run `yarn dev-server`
 
-## Pre commit hooks
+## Pre push hooks
 
-We use `husky` to run linters and formatters on each commit to help ensure that code quality is maintained before pushes. These will be done automatically, however if your device is ~~trash~~ slow then it is acceptable to add `--no-verify` to the end of your `git commit`. However if you are going to push the commit(s) avoid doing this and allow the precommits to run before you push.
+We use `husky` to run linters and formatters on each push to help ensure that code quality is maintained before pushes. These will be done automatically, however if your device is ~~trash~~ slow then it is acceptable to add `--no-verify` to the end of your `git push`. Note that pushing failing code will not allow you to merge, so it is recommended to let them run.
 
 ## Code generation
 
