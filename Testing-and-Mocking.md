@@ -31,7 +31,10 @@ Initial steps to setup stripe:
 ```
 stripe login
 ```
-In three seperate terminals:
+
+You will also need to set the `STRIPE_API_KEY` by using the Standard key secret key from the [Stripe developer dashboard](https://dashboard.stripe.com/test/apikeys). Ask for credentials from the relevant person to get access to this.
+
+In three separate terminals:
 ```
 yarn dev-server
 ```
