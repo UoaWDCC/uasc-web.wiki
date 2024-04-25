@@ -30,30 +30,22 @@ After a user signs up through the web app, extra information will be populated t
 
 This manages the link between users and booking IDs
 
-| **Field**       | **Type**  | **Example Value**                   |
-| --------------- | --------- | ----------------------------------- |
-| user_id         | reference | /users/lVsOjAp06AfD6atT8bnrVEpcdcg2 |
-| booking_slot_id | reference | /booking_slot/sddsdsdsds            |
-| stripe_payment_id | string| 'asddsdsddsd'           |
-
-
-Times of timestamps should be set to midnight.
+| **Field**         	| **Type**  	| **Example Value**                                                    	|
+|-------------------	|-----------	|----------------------------------------------------------------------	|
+| user_id           	| reference 	| /users/lVsOjAp06AfD6atT8bnrVEpcdcg2                                  	|
+| booking_slot_id   	| reference 	| /booking_slot/sddsdsdsds                                             	|
+| stripe_session_id 	| string    	| 'cs_test_a11YYufWQzNY63zpQ6QSNRQhkUpVph4WRmzW0zWJO2znZKdVujZ0N0S22u' 	|
 
 ## `booking_slot` collection
 
-The times that are available for the users to book
+An individual slot a user can book on. These slots should be for a specific day.
 
-| **Field**       | **Type**  | **Example Value** |
-| --------------- | --------- | ----------------- |
-| product_id      | string    | stripe format     |
-| active          | boolean   | true              |
-| display_price   | number    | 50                |
-| name            | string    |                   |
-| description     | string    |                   |
-| start_date      | timestamp |                   |
-| end_date        | timestamp |                   |
-| max_bookings    | number    | 30                |
-| remaining_spots | number    | 20                |
+| **Field**         	| **Type**  	| **Description**                                                      	| **Example Value**        	|
+|-------------------	|-----------	|----------------------------------------------------------------------	|--------------------------	|
+| stripe_product_id 	| string    	| The [stripe product](https://docs.stripe.com/api/products) ID to use 	| 'prod_NWjs8kKbJWmuuc'    	|
+| description       	| string?   	| An optional description for this date                                	| Beginners Weekend        	|
+| date              	| timestamp 	| The date this booking slot refers to                                 	| 23 July 2024 at 00:00:00 	|
+| max_bookings      	| number    	| The maximum number of bookings that can exist on this date           	| 30                       	|
 
 ## `requests` collection
 
