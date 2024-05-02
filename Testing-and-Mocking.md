@@ -31,6 +31,7 @@ ngrok config add-authtoken <TOKEN>
 3. In the routes section, Routes -> Request Headers and add the key: `ngrok-skip-browser-warning` and the value: `true`
 
 **Note:** Due to free ngrock account limitations, you **cannot** save the configuration but the request headers still work. 
+
 4. You can then start the tunel by clicking `Start a Tunnel`
 5. After starting the tunnel, copy the `Copy and paste the following into your terminal.` field and change the port to the server port(you can start the UASC server by running `yarn dev-server`). 
 6. Add the ngrock URL to the [stripe webhook dashboard](https://dashboard.stripe.com/test/webhooks/).
