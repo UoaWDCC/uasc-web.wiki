@@ -27,11 +27,13 @@ Steps for local testing, WIP to add to Wiki.
 ```
 ngrok config add-authtoken <TOKEN>
 ```
-2. Load into the dashboard and find the [Cloud Edge -> Edges](https://dashboard.ngrok.com/cloud-edge/edges) tab and create a new Edge.
+2. Load into the dashboard and find the [Cloud Edge -> Edges](https://dashboard.ngrok.com/cloud-edge/edges) tab and create a new Edge, this is to [bypass the ngrock browser warning](https://stackoverflow.com/questions/73017353/how-to-bypass-ngrok-browser-warning/77764864#77764864).
 3. In the routes section, Routes -> Request Headers and add the key: `ngrok-skip-browser-warning` and the value: `true`
+
 **Note:** Due to free ngrock account limitations, you **cannot** save the configuration but the request headers still work. 
 4. You can then start the tunel by clicking `Start a Tunnel`
-5. After starting the tunnel, copy the `Copy and paste the following into your terminal.` field and change the port to the server port. 
+5. After starting the tunnel, copy the `Copy and paste the following into your terminal.` field and change the port to the server port(you can start the UASC server by running `yarn dev-server`). 
+6. 
 
 ## Stripe webhook testing
 
