@@ -20,6 +20,19 @@ We can use the emulator for firebase when doing jest testing, but prefer to play
 
 use `yarn firebase-test "jest <file name>"` to run a test that requires firestore or firebase auth. Note that file name should be the name not a path
 
+Steps for local testing, WIP to add to Wiki.
+
+# ngrock testing
+1. Start by [installing ngrock](https://ngrok.com/docs/getting-started/) and add the auth token provided in the dashboard. 
+```
+ngrok config add-authtoken <TOKEN>
+```
+2. Load into the dashboard and find the [Cloud Edge -> Edges](https://dashboard.ngrok.com/cloud-edge/edges) tab and create a new Edge.
+3. In the routes section, Routes -> Request Headers and add the key: `ngrok-skip-browser-warning` and the value: `true`
+**Note:** Due to free ngrock account limitations, you **cannot** save the configuration but the request headers still work. 
+4. You can then start the tunel by clicking `Start a Tunnel`
+5. After starting the tunnel, copy the `Copy and paste the following into your terminal.` field and change the port to the server port. 
+
 ## Stripe webhook testing
 
 For local testing, ensure that your .env file has a `STRIPE_LOCAL` or `STRIPE_API_SECRET` key, which stores the stripe local webhook key for testing purposes.
