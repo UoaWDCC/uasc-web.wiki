@@ -38,36 +38,38 @@ ngrok config add-authtoken <TOKEN>
 7. Easier to follow steps as below !
 
 ## Stripe webhook testing
-
-For local testing, ensure that your .env file has a `STRIPE_LOCAL` or `STRIPE_API_SECRET` key, which stores the stripe local webhook key for testing purposes.
-
-Follow the current [link](https://docs.stripe.com/webhooks#test-webhook) for local testing.
 Make sure you have [Stripe CLI installed](https://docs.stripe.com/stripe-cli).
 
-Initial steps to setup stripe:
+For local testing, ensure that your server `.env` file has a `STRIPE_API_KEY`, which stores the stripe API key for local testing purposes. This is the Standard key secret from the [Stripe developer dashboard](https://dashboard.stripe.com/test/apikeys). Ask for credentials from the relevant person to get access to this.
+
+For receiving test webhook events, you will also need to generate a `STRIPE_WEBHOOK_SECRET`. Do this by:
+1. Logging in to Stripe
 ```
 stripe login
 ```
 
-You will also need to set the `STRIPE_API_KEY` by using the Standard key secret key from the [Stripe developer dashboard](https://dashboard.stripe.com/test/apikeys). Ask for credentials from the relevant person to get access to this.
+and, in three separate terminals,
 
-In three separate terminals:
-```
-yarn dev-server
-```
-Terminal two: After running this command, make sure you copy the secret and add it to `.env` under `STRIPE_LOCAL`
+2. Forward Stripe webhook events to the dev server:
 ```
 stripe listen --forward-to localhost:8000/webhook
 ```
-Terminal three
+which generates a webhook secret. You will need to place this secret under the `STRIPE_WEBHOOK_EVENT` key in the server `.env` file.
+
+3. Start the server in another terminal
+```
+yarn dev-server
+```
+4. Trigger Stripe webhook events in another terminal
 ```
 stripe trigger checkout.session.completed --add checkout_session:metadata.type=membership --add checkout_session:client_reference_id=REFERENCE_ID_HERE
 ```
 
-Testing with invalid `metadata` and `client_reference_id` will result in different HTTP error codes. 
+You can test with invalid `metadata` and `client_reference_id`, which should result in different HTTP status codes from the server.
 
-To create a UID to test with, head to https://console.firebase.google.com/ and login.
+### Creating a Firebase test user
+To create a UID to test with, head to https://console.firebase.google.com/ and login with the credentials.
 
 Go into the UASC project. Build->Authentication->Add user. Enter an email and password. Copy the User ID. 
 
-Head over to Firebase Database->Data->Click the `users` collection->Add document->Set the Document ID as the UID and add a field called "membership" set it to "guest". 
+Head over to Firebase Database->Data->Click the `users` collection->Add document->Set the Document ID as the UID and add a field called "membership" set it to "guest".
