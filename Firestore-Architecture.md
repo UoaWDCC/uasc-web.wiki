@@ -26,6 +26,16 @@ After a user signs up through the web app, extra information will be populated t
 | university_year      | string                       | "2nd" or "Graduate"        |
 | stripe_id            | string                       | "asdsdsdssd"               |
 
+## `booking_slot` collection
+
+An individual slot a user can book on. These slots should be for a specific day.
+
+| **Field**         	| **Type**  	| **Description**                                                      	| **Example Value**        	|
+|-------------------	|-----------	|----------------------------------------------------------------------	|--------------------------	|
+| description       	| string?   	| An optional description for this date                                	| Beginners Weekend        	|
+| date              	| timestamp 	| The date this booking slot refers to                                 	| 23 July 2024 at 00:00:00 	|
+| max_bookings      	| number    	| The maximum number of bookings that can exist on this date           	| 30                       	|
+
 ## `bookings` collection
 
 This manages the link between users and booking IDs
@@ -36,16 +46,6 @@ This manages the link between users and booking IDs
 | booking_slot_id   	| reference 	| /booking_slot/sddsdsdsds                                             	|
 | stripe_session_id 	| string    	| 'cs_test_a11YYufWQzNY63zpQ6QSNRQhkUpVph4WRmzW0zWJO2znZKdVujZ0N0S22u' 	|
 
-## `booking_slot` collection
-
-An individual slot a user can book on. These slots should be for a specific day.
-
-| **Field**         	| **Type**  	| **Description**                                                      	| **Example Value**        	|
-|-------------------	|-----------	|----------------------------------------------------------------------	|--------------------------	|
-| stripe_product_id 	| string    	| The [stripe product](https://docs.stripe.com/api/products) ID to use 	| 'prod_NWjs8kKbJWmuuc'    	|
-| description       	| string?   	| An optional description for this date                                	| Beginners Weekend        	|
-| date              	| timestamp 	| The date this booking slot refers to                                 	| 23 July 2024 at 00:00:00 	|
-| max_bookings      	| number    	| The maximum number of bookings that can exist on this date           	| 30                       	|
 
 ## `requests` collection
 
