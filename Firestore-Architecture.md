@@ -44,7 +44,7 @@ This manages the link between users and booking IDs
 |-------------------	|-----------	|----------------------------------------------------------------------	|
 | user_id           	| reference 	| /users/lVsOjAp06AfD6atT8bnrVEpcdcg2                                  	|
 | booking_slot_id   	| reference 	| /booking_slot/sddsdsdsds                                             	|
-| stripe_session_id 	| string    	| 'cs_test_a11YYufWQzNY63zpQ6QSNRQhkUpVph4WRmzW0zWJO2znZKdVujZ0N0S22u' 	|
+| stripe_payment_id 	| string    	| 'cs_test_a11YYufWQzNY63zpQ6QSNRQhkUpVph4WRmzW0zWJO2znZKdVujZ0N0S22u' 	|
 
 
 ## `requests` collection
