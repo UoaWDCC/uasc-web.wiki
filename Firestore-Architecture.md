@@ -17,7 +17,6 @@ After a user signs up through the web app, extra information will be populated t
 | emergency_relation   | string                       | Friend                     |
 | first_name           | string                       | John                       |
 | last_name            | string                       | Doe                        |
-| membership           | string                       | "admin" or "member""       |
 | dietary requirements | string                       | "no dairy"                 |
 | faculty              | string or undefined          | Engineering                |
 | university           | 'UoA' or string or undefined | 'Waikato'                  |
