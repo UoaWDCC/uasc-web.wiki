@@ -1,5 +1,9 @@
 We may need to mock some resources in cases that we do not want to continuously make network requests (such as in the case of stripe).
 
+## Swagger compatiable timestamps
+
+You can run the script `yarn workspace server timestamp yyyy-mm-dd yyyy-mm-dd` (Format `startDate` then `endDate`) to get a timestamp that can be sent as a request body in swagger
+
 ## Stripe Example
 
 https://stackoverflow.com/a/72482906
