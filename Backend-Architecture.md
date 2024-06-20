@@ -16,3 +16,7 @@ This means that for the backend we will need to focus on writing:
 `services`: Typescript *classes* which perform operations that are consumed by *controllers*
 
 `controllers`: Typescript *classes* annotated using [tsoa](https://tsoa-community.github.io/docs/) to describe the behavior of routes
+
+## Note on dates
+
+Please be aware that **ALL** dates should be stored as UTC midnight - i.e if you want to store the date `27/04/2022` you must first remove the local timezone offset and then set the time to *exactly* midnight on every level of precision. 
