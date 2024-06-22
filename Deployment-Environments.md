@@ -6,7 +6,7 @@
 
 ## Production
 
-**Frontend**: https://uasc-dev.wdcc.co.nz/
+**Frontend**: https://uasc-prod.web.app/
 
 **Backend**: https://wdcc-uasc-api.fly.dev/
 
