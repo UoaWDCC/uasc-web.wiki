@@ -20,3 +20,5 @@ This means that for the backend we will need to focus on writing:
 ## Note on dates
 
 Please be aware that **ALL** dates should be stored as UTC midnight - i.e if you want to store the date `27/04/2022` you must first remove the local timezone offset and then set the time to *exactly* midnight on every level of precision. 
+
+Due to the way readonly props are serialized, the `nanoseconds` and `seconds` field are prefixed with an underscore (`_`) keep this in mind when writing tests etc
