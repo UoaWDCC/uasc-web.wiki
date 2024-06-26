@@ -15,6 +15,8 @@ This page should reflect the keys/values in the file `server\src\business-layer\
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
 | `checkout_type` | Used when creating a checkout session with `createCheckoutSession` in `server\src\business-layer\services\StripeService.ts`. | `booking` or `membership`                              |
 | `booking_slot`  | Serialized array of `booking_slot` ids, for retrieval on webhook                                                             | e.g `["ef40TsK5emACG5K08j2n", "Zx0hVyCax6YhTl9PRcTq"]` |
+|`start_date`| a date **string** that indicates the first date (inclusive) for the booking session | `27/04/2021` |
+|`end_date`| a date **string** that indicates the last date (inclusive) for the booking session | `27/04/2021` |
 
 ## How to set up metadata in stripe
 
