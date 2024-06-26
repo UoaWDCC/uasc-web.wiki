@@ -2,11 +2,19 @@
 
 This page should reflect the keys/values in the file `server\src\business-layer\utils\StripeProductMetadata.ts`.
 
-## Keys
-|Key|Description|Possible Values|
-|---|----|---|
-|`checkout_type`|Used when creating a checkout session with `createCheckoutSession` in `server\src\business-layer\services\StripeService.ts`. **NOT NEEDED WHEN SETTING UP PRODUCTS IN STRIPE**| `booking` or `membership`|
-|`membership_type`|Used when creating products in stripe for memberships|`uoa_returning` or `uoa_new` or `other_returning` or `other_new`|
+## Keys For Products
+
+| Key                  | Description                                                                                                        | Possible Values                                                  |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------- |
+| `membership_type`    | Used when creating products in stripe for memberships                                                              | `uoa_returning` or `uoa_new` or `other_returning` or `other_new` |
+| `lodge_pricing_type` | Whether or not to charge the user $40 or $60 based for a booking - only single fridays or saturday nights cost $60 | `normal` or `single_friday_or_saturday`                          |
+
+## Keys For Checkout Sessions (is NOT controlled through stripe dashboard)
+
+| Key             | Description                                                                                                                  | Possible Values                                        |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| `checkout_type` | Used when creating a checkout session with `createCheckoutSession` in `server\src\business-layer\services\StripeService.ts`. | `booking` or `membership`                              |
+| `booking_slot`  | Serialized array of `booking_slot` ids, for retrieval on webhook                                                             | e.g `["ef40TsK5emACG5K08j2n", "Zx0hVyCax6YhTl9PRcTq"]` |
 
 ## How to set up metadata in stripe
 
