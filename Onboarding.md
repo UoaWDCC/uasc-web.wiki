@@ -6,7 +6,7 @@ If you are going to be developing, this is the right place to start.
 To clone repo, run `git clone https://github.com/UoaWDCC/uasc-web.git`. Make sure you have [git](https://git-scm.com) installed (check by running `git --version` in a terminal).
 
 ### Installing node and yarn
-**We are using Node version 20.0.0**
+**We are using Node version 20.3**
 
 It is recommended to use [volta](https://volta.sh) to manage your Node and Yarn version. Install it with:
 - [Windows](https://docs.volta.sh/guide/getting-started#windows-installation)
