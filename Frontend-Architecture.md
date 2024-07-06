@@ -1,4 +1,4 @@
-We are using the [CRA (Create React App)](https://create-react-app.dev/) workflow for React. This is supplemented with OpenAPI fetch as our fetch client, with React Query to manage server state, as well as sweet state for client side state. Styling is to be done using tailwind CSS.
+We are using NextJS 14.2 with app router (see https://github.com/UoaWDCC/uasc-web/pull/592). This is supplemented with OpenAPI fetch as our fetch client, with React Query to manage server state, as well as sweet state for client side state. Styling is to be done using tailwind CSS.
 
 ## DateUtils 
 
