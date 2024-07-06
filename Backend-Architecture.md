@@ -27,9 +27,9 @@ Due to the way readonly props are serialized, the `nanoseconds` and `seconds` fi
 
 ### Checking availability
 
-We have booking_slots which refer to the date and has a max_bookings. The way we calculate the availability is:
+We have `booking_slots` which refer to the date and has a `max_bookings`. The way we calculate the availability is:
 
-check how many slots there are in the bookings collection - which refers to individual bookings made, no date data is stored in there, instead it has a field that refers to an id of a booking_slot
-the available slots for a booking_slot is: the max_bookings minus the amount of bookings pointing to a booking_slot
-in case of displaying availability to the user we also minus off the amount of checkout sessions that have that booking_slot's id in its metadata
-The way we use this with stripe is when we create a checkout session we add an array of dates pointing to the booking_slot id (serialised as a string with JSON.stringify) to the metadata.
+1. check how many slots there are in the bookings collection - which refers to individual bookings made, no date data is stored in there, instead it has a field that refers to an id of a `booking_slot`
+2. the available slots for a `booking_slot` is: the `max_bookings` minus the amount of bookings pointing to a `booking_slot`
+in case of displaying availability to the user we also minus off the amount of checkout sessions that have that `booking_slot`'s id in its metadata
+3. The way we use this with stripe is when we create a checkout session we add an array of dates pointing to the booking_slot id (serialised as a string with JSON.stringify) to the metadata.
