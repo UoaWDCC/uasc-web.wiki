@@ -77,3 +77,16 @@ To create a UID to test with, head to https://console.firebase.google.com/ and l
 Go into the UASC project. Build->Authentication->Add user. Enter an email and password. Copy the User ID. 
 
 Head over to Firebase Database->Data->Click the `users` collection->Add document->Set the Document ID as the UID and add a field called "membership" set it to "guest".
+
+
+## Testing
+### Testing endpoints:
+
+```
+yarn test-endpoints
+```
+
+### Testing other server scripts
+```
+yarn test-server
+```
