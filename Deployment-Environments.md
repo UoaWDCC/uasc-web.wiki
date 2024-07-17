@@ -1,3 +1,5 @@
+Deployment is done through either manual deployment from the master branch [workflow](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-client-production.yml) or cron scheduled deployment from the stable branch [workflow](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-client-stable.yml)
+
 ## Staging
 
 **Frontend**: https://uasc-ceebc.web.app/
