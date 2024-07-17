@@ -1,6 +1,6 @@
 Deployment to production is done through workflows:
-1. Manually running the [workflow](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-client-production.yml) to deploy from the master branch
-2. Cron scheduled deployment at `00:00 UTC` (or manual workflow run) from the stable branch [workflow](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-client-stable.yml)
+1. Create a _pull request_ from `master` to `stable` and merge
+2. Cron scheduled deployment every 30 minutes or dispatch of [`deploy-client-production.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-client-production.yml)
 
 ## Staging
 
