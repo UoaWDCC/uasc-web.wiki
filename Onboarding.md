@@ -30,7 +30,7 @@ We are using **yarn workspaces** so if you want to (run all these commands from 
 
 These are configurations required to run the application. The files you need are (exact file names):
 - `server/.env`
-- `uasc-next/.env` 
+- `client/.env` 
 
 See the templates at the bottom of the page for the env file setup.
 
@@ -105,10 +105,6 @@ Make sure you have firebase cli installed globally with `npm install -g firebase
 ### Storybook
 
 To start storybook, run `yarn storybook`.
-
-## Manual testing
-
-Make sure the DEV environment variable is set to something in `server/.env`, unless there is something you absolutely have to test on prod, then you may temporarily comment it out using `#`.
 
 ### Generate tokens
 
