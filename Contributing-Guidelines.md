@@ -6,7 +6,7 @@ Please create it on the [project board](https://github.com/orgs/UoaWDCC/projects
 
 ## Branch names
 
-Apart from development not related to any issue, create a branch and name it as the following: `<issue-number>_<relevant-name>`. **Note:** keep the name appropriate to the issue (exceptions are made for super funny names).
+Apart from development not related to any issue, create a branch and name it as the following: `<issue-number>-<relevant-name>`. **Note:** keep the name appropriate to the issue (exceptions are made for super funny names).
 
 recommended workflow for creating a new branch:
 1. `git checkout master`
