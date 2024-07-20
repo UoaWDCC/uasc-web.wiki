@@ -11,6 +11,7 @@ Deployment to production is done through workflows:
 ## Production
 
 **Frontend**: https://uasc-prod.web.app/
+- Available at https://uasc.co.nz
 
 **Backend**: https://wdcc-uasc-api.fly.dev/
 
