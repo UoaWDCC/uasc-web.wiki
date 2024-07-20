@@ -42,6 +42,12 @@ Will automatically be deployed on merge to master through [`deploy-server.stagin
 
 We have **two** separate firebase projects for Staging and Prod. The service account for the prod instance will **not** be shared. Contact any of the contributors for access to the *staging* service account or client sdk.
 
+## Sanity.io
+
+There are *two* separate projects for sanity, which require different env variables
+- Project shared by local and preview 
+- Project shared by staging and production
+
 ## Secrets
 
 We have a variety of secrets used for deployment. 
