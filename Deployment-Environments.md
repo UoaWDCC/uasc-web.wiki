@@ -2,7 +2,7 @@
 
 ### SSG
 
-We make use of the [`export`](https://nextjs.org/docs/pages/building-your-application/deploying/static-exports) to avoid running a node.js server for the frontend. This means that we will have stale data unless we rebuild. This also means that [unsupported features](https://nextjs.org/docs/pages/building-your-application/deploying/static-exports#unsupported-features) must not be used.
+We make use of the [`static site generation (SSG)`](https://nextjs.org/docs/pages/building-your-application/deploying/static-exports) to avoid running a node.js server for the frontend. This means that we will have stale data unless we rebuild. This also means that [unsupported features](https://nextjs.org/docs/pages/building-your-application/deploying/static-exports#unsupported-features) must not be used.
 
 ### Production
 
