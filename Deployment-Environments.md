@@ -6,7 +6,7 @@ Deployment to production is done through workflows:
 
 ## How to deploy back-end
 
-You will have to dispatch [`deploy-server.production.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-server.production.yml)
+You will have to dispatch [`deploy-server.production.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-server.production.yml) manually.
 
 ## Staging
 
