@@ -1,12 +1,29 @@
 ## How to deploy client
 
+### SSG
+
+We make use of the [`export`](https://nextjs.org/docs/pages/building-your-application/deploying/static-exports) to avoid running a node.js server for the frontend. This means that we will have stale data unless we rebuild. This also means that [unsupported features](https://nextjs.org/docs/pages/building-your-application/deploying/static-exports#unsupported-features) must not be used.
+
+### Production
+
 Deployment to production is done through workflows:
 1. Create a [_pull request_](https://github.com/UoaWDCC/uasc-web/compare/stable...master) from `master` to `stable` and merge
-2. Cron scheduled deployment of the `stable` branch every 30 minutes or dispatch of [`deploy-client-production.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-client-production.yml)
+2. Cron scheduled deployment of the `stable` branch every 30 minutes or dispatch of [`deploy-client-production.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-client-production.yml)`
+
+### Staging
+
+- On pull request it is deployed via [`firebase-client-hosting-pull-request.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/firebase-client-hosting-pull-request.yml) to a preview channel (**NOT** one of the domains listed below)
+- On merge it is automatically deployed to the staging site via [`firebase-client-hosting-merge.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/firebase-client-hosting-merge.yml)
 
 ## How to deploy back-end
 
+### Production
+
 You will have to dispatch [`deploy-server.production.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-server.production.yml) manually.
+
+### Staging
+
+Will automatically be deployed on merge to master through [`deploy-server.staging.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-server.staging.yml)
 
 ## Staging
 
