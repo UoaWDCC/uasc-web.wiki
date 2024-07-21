@@ -1,4 +1,6 @@
-We use [Firestore](https://firebase.google.com/docs/firestore) to manage the database infrastructure. Firestore index rules are currently not set up.
+We use [Firestore](https://firebase.google.com/docs/firestore) to manage the database infrastructure. All firestore types should be defined and documented in `server/src/data-layer/models/firebase.ts`. 
+
+Furthermore, new collections need to be created in `server/src/data-layer/adapters/FirestoreCollections.ts`
 
 ## `users` collection
 
