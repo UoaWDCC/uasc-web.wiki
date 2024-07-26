@@ -46,3 +46,17 @@ This manages the link between users and booking IDs
 | user_id           	| reference 	| /users/lVsOjAp06AfD6atT8bnrVEpcdcg2                                  	|
 | booking_slot_id   	| reference 	| /booking_slot/sddsdsdsds                                             	|
 | stripe_payment_id 	| string    	| 'cs_test_a11YYufWQzNY63zpQ6QSNRQhkUpVph4WRmzW0zWJO2znZKdVujZ0N0S22u' 	|
+
+## `event_slot` collection
+
+An event slot and supposedly upcoming events collection that is linked to these slots
+
+| **Field**     | **Type**  | **Description**                                                      | **Example**                                                  |
+|---------------|-----------|----------------------------------------------------------------------|--------------------------------------------------------------|
+| title         | string    | The title of this event                                              | Snowboarding race!                                           |
+| description   | string?   | An optional description for this event in markdown format            | Come join your friends in this exciting UASC event and race! |
+| image_url     | string?   | The link for the image to display on the event page                  |                                                              |
+| location      | string    | The location of this event                                           | University of Auckland                                       |
+| start_date    | Timestamp | Start date of the event in UTC time                                  |                                                              |
+| end_date      | Timestamp | End date of the event in UTC time                                    |                                                              |
+| max_occupancy | number?   | Max number of attendees at this event, left as optional for uncapped | 30                                                           |
