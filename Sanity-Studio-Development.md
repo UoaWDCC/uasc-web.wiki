@@ -59,6 +59,7 @@ export const ContactDetailSchema: SchemaTypeDefinition = {
 
 >[!NOTE]
 > This schema needs to be imported into `client\sanity\schema.ts` under the `types` field.
+> To make the schema visible in the studio you will have to also manually add it to `client\sanity.config.ts`
 
 
 **Afterwards** we are able to create new data in the studio route and fetch it in the app. For convenience we should do the following:
