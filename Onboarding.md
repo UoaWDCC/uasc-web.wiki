@@ -38,7 +38,7 @@ See the templates at the bottom of the page for the env file setup.
 
 ### ENV File format
 
-You will have to create a file called `.env` in both the `/uasc-next` and `/server` directories. Paste the relevant templates in and obtain the secrets.
+You will have to create a file called `.env` in both the `/client` and `/server` directories. Paste the relevant templates in and obtain the secrets.
 
 **Client**:
 
@@ -81,7 +81,7 @@ We use `husky` to run linters and formatters on each push to help ensure that co
 
 We make use of `openapi-typescript` to create types for the frontend (based on `swagger.json`) when calling our backend API and `tsoa` to automatically generate routes for our express application and create a `swagger.json`.
 
-- To generate types for the frontend run `yarn workspace uasc-next generate-types`
+- To generate types for the frontend run `yarn workspace client generate-types`
 - To generate routes for the backend run `yarn workspace server tsoa spec-and-routes`
 
 **Note:** this is automatically handled when running the dev commands
