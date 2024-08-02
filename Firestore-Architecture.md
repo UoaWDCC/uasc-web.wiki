@@ -60,3 +60,40 @@ An event slot and supposedly upcoming events collection that is linked to these 
 | start_date    | Timestamp | Start date of the event in UTC time                                  |                                                              |
 | end_date      | Timestamp | End date of the event in UTC time                                    |                                                              |
 | max_occupancy | number?   | Max number of attendees at this event, left as optional for uncapped | 30                                                           |
+
+## `booking_history` collection
+
+All documents in this collection will contain the following fields:
+
+| Field       | Type                                      | Description                                                                                       | Example                       |
+|-------------|-------------------------------------------|---------------------------------------------------------------------------------------------------|-------------------------------|
+| timestamp   | `Timestamp`                               | The time which the booking operation was performed. MUST be in UTC format                         | `2024-08-02T07:38:35Z`        |
+| start_date  | `Timestamp`                               | The start of the operated on date range                                                           | `2024-08-01T00:00:00Z`        |
+| end_date    | `Timestamp`                               | The end of the operated on date range                                                             | `2024-08-01T23:59:59Z`        |
+| event_type  | `"added_user_to_booking" \| "removed_user_from_booking" \| "changed_date_availability"` | The type of event that the admin performed, used for parsing on the front-end                     | `"added_user_to_booking"`     |
+
+Based on the type of event, there will also be additional fields:
+
+### `BookingAddedEvent`
+
+| Field       | Type            | Description                                                                                       | Example                       |
+|-------------|-----------------|---------------------------------------------------------------------------------------------------|-------------------------------|
+| uid         | `string`        | The id corresponding to the user who had a **manually** added booking                             | `user123`                     |
+| event_type  | `"added_user_to_booking"` | The type of event that the admin performed, used for parsing on the front-end                     | `"added_user_to_booking"`     |
+
+### `BookingDeletedEvent`
+
+| Field       | Type            | Description                                                                                       | Example                       |
+|-------------|-----------------|---------------------------------------------------------------------------------------------------|-------------------------------|
+| uid         | `string`        | The id corresponding to the user who had a **manually** deleted booking                           | `user456`                     |
+| event_type  | `"removed_user_from_booking"` | The type of event that the admin performed, used for parsing on the front-end                     | `"removed_user_from_booking"` |
+
+### `BookingAvailabilityChangeEvent`
+
+| Field       | Type            | Description                                                                                       | Example                       |
+|-------------|-----------------|---------------------------------------------------------------------------------------------------|-------------------------------|
+| change      | `number`        | The **signed** difference between the newly available slots and the previously available slots    | `-32`                         |
+| event_type  | `"changed_date_availability"` | The type of event that the admin performed, used for parsing on the front-end                     | `"changed_date_availability"` |
+
+
+
