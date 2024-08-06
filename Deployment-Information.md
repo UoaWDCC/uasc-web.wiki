@@ -40,6 +40,9 @@ Will automatically be deployed on merge to master through [`deploy-server.stagin
 
 **Backend**: https://wdcc-uasc-api.fly.dev/
 
+>[!NOTE]
+>The status of the backend can be monitored at https://stats.uptimerobot.com/df4pbd5X0c
+
 ## Firebase
 
 We have **two** separate firebase projects for Staging and Prod. The service account for the prod instance will **not** be shared. Contact any of the contributors for access to the *staging* service account or client sdk.
