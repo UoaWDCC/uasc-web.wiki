@@ -41,7 +41,7 @@ Will automatically be deployed on merge to master through [`deploy-server.stagin
 **Backend**: https://wdcc-uasc-api.fly.dev/
 
 >[!NOTE]
->The status of the backend can be monitored at https://stats.uptimerobot.com/df4pbd5X0c
+>The status of the **production** backend can be monitored at https://stats.uptimerobot.com/df4pbd5X0c
 
 ## Firebase
 
