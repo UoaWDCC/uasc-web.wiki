@@ -35,13 +35,13 @@ Will automatically be deployed on merge to master through [`deploy-server.stagin
 
 ## Production
 
-**Frontend**: https://uasc-prod.web.app/
+**Frontend**: https://uasc.pages.dev/ (Hosted on Cloudflare pages)
 - Available at https://uasc.co.nz
 
 **Backend**: https://wdcc-uasc-api.fly.dev/
 
 >[!NOTE]
->The status of the **production** backend can be monitored at https://stats.uptimerobot.com/df4pbd5X0c
+>The status of the **production** API and Website can be monitored at https://stats.uptimerobot.com/df4pbd5X0c
 
 ## Firebase
 
