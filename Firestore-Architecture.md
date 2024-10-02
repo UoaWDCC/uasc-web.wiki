@@ -51,15 +51,17 @@ This manages the link between users and booking IDs
 
 An event slot and supposedly upcoming events collection that is linked to these slots
 
-| **Field**     | **Type**  | **Description**                                                      | **Example**                                                  |
-|---------------|-----------|----------------------------------------------------------------------|--------------------------------------------------------------|
-| title         | string    | The title of this event                                              | Snowboarding race!                                           |
-| description   | string?   | An optional description for this event in markdown format            | Come join your friends in this exciting UASC event and race! |
-| image_url     | string?   | The link for the image to display on the event page                  |                                                              |
-| location      | string    | The location of this event                                           | University of Auckland                                       |
-| start_date    | Timestamp | Start date of the event in UTC time                                  |                                                              |
-| end_date      | Timestamp | End date of the event in UTC time                                    |                                                              |
-| max_occupancy | number?   | Max number of attendees at this event, left as optional for uncapped | 30                                                           |
+| **Field**           | **Type**  | **Description**                                                                                                     | **Example**                                                  |
+|---------------------|-----------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------|
+| title               | string    | The title of this event                                                                                             | Snowboarding race!                                           |
+| description         | string?   | An optional description for this event in markdown format                                                           | Come join your friends in this exciting UASC event and race! |
+| image_url           | string?   | The link for the image to display on the event page                                                                 |                                                              |
+| location            | string    | The location of this event                                                                                          | University of Auckland                                       |
+| start_date          | Timestamp | Start date of the event in UTC time                                                                                 |                                                              |
+| end_date            | Timestamp | The signup period end date.                                                                                         |                                                              |
+| physical_start_date | Timestamp | Event start date for the event i.e the day members should meet at shads,                                            |                                                              |
+| physical_end_date?  | Timestamp | Event end time for the event i.e the last day members will be at the lodge, is optionial in case of one day events. |                                                              |
+| max_occupancy       | number?   | Max number of attendees at this event, left as optional for uncapped                                                | 30                                                           |
 
 ## `booking_history` collection
 
