@@ -82,5 +82,4 @@ https://docs.google.com/spreadsheets/d/SPREADSHEET_ID/edit?gid=SHEET_ID#gid=SHEE
 > <img width="300" alt="Screenshot 2024-10-05 at 3 43 06 PM" src="https://github.com/user-attachments/assets/85b48b49-9217-4360-9c2a-c498a1c55def">
 * The other environment variables are self explanatory and required as below:
   * `BASE_URL` - backend url used to fetch all the users
-  * `API_KEY` - the firebase api key
-  * `USER_ID` - user id to generate jwt token
+  * `NEXT_PUBLIC_FIREBASE_API_KEY` - the public client api key
