@@ -61,17 +61,19 @@ We have a variety of secrets used for deployment.
 
 To setup the google sheet members action, we the following secrets:
 
-* `GOOGLE_SHEET_ID`
-* `GOOGLE_SPREADSHEET_ID` - These are obtained from the following:
+* `MEMBERS_GOOGLE_SHEET_ID`, `MEMBERS_GOOGLE_SPREADSHEET_ID` - These are obtained from the following:
 ```
-https://docs.google.com/spreadsheets/d/SPREADSHEET_ID/edit
-                                          ^^^^^^^
+https://docs.google.com/spreadsheets/d/SPREADSHEET_ID/edit?gid=SHEET_ID#gid=SHEET_ID
+                                          ^^^^^^^                ^[1]
 ```
 >[!NOTE] 
-> We need to create a google sheet if one doesn't exist yet and **share** this sheet with the `GOOGLE_SERVICE_ACCOUNT_JSON.client_email`!
-> Also note that the `GOOGLE_SHEET_ID` isn't the number sheet_id but the one on the bottom left
+> [1] Note that `GOOGLE_SHEET_ID` isn't the number `sheet_id` found in the URL  but the one on the bottom left
 > 
 > <img width="233" alt="Screenshot 2024-10-05 at 4 06 30 PM" src="https://github.com/user-attachments/assets/45ed18af-b5e4-4e3e-af5d-2aae119135f8">
+
+>[!IMPORTANT]
+> We need to create a google sheet if one doesn't exist yet and **share** this sheet with the `GOOGLE_SERVICE_ACCOUNT_JSON.client_email`!
+
 
 * `GOOGLE_SERVICE_ACCOUNT_JSON` - This is just the json generated in google apis
 > [!NOTE]
