@@ -61,7 +61,8 @@ We have a variety of secrets used for deployment.
 
 To setup the google sheet members action, we the following secrets:
 
-* `GOOGLE_SPREADSHEET_ID` - This is obtained from the following:
+* `GOOGLE_SHEET_ID`
+* `GOOGLE_SPREADSHEET_ID` - These are obtained from the following:
 ```
 https://docs.google.com/spreadsheets/d/SPREADSHEET_ID/edit?gid=SHEET_ID#gid=SHEET_ID
                                           ^^^^^^^
