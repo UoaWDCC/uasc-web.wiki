@@ -67,7 +67,7 @@ https://docs.google.com/spreadsheets/d/SPREADSHEET_ID/edit?gid=SHEET_ID#gid=SHEE
                                           ^^^^^^^                ^[1]
 ```
 >[!NOTE] 
-> [1] Note that `GOOGLE_SHEET_ID` isn't the number `sheet_id` found in the URL  but the one on the bottom left
+> [1] Note that `GOOGLE_SHEET_ID` isn't the number `sheet_id` found in the URL  but the one on the bottom left of the google sheet
 > 
 > <img width="233" alt="Screenshot 2024-10-05 at 4 06 30 PM" src="https://github.com/user-attachments/assets/45ed18af-b5e4-4e3e-af5d-2aae119135f8">
 
