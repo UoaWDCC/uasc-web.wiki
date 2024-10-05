@@ -56,3 +56,22 @@ There are *two* separate projects for sanity, which require different env variab
 ## Secrets
 
 We have a variety of secrets used for deployment. 
+
+## Google sheet members action
+
+To setup the google sheet members action, we the following secrets:
+
+* `GOOGLE_SPREADSHEET_ID` - This is obtained from the following:
+```
+https://docs.google.com/spreadsheets/d/SPREADSHEET_ID/edit?gid=SHEET_ID#gid=SHEET_ID
+                                          ^^^^^^^
+```
+* `GOOGLE_SERVICE_ACCOUNT_JSON` - This is just the json generated in google apis
+> [!NOTE]
+> We need to enable the [Google Sheets API](https://console.developers.google.com/apis/api/sheets.googleapis.com/overview)
+>
+> <img width="300" alt="Screenshot 2024-10-05 at 3 43 06 PM" src="https://github.com/user-attachments/assets/85b48b49-9217-4360-9c2a-c498a1c55def">
+* The other environment variables are self explanatory and required as below:
+  * `BASE_URL` - backend url used to fetch all the users
+  * `API_KEY` - the firebase api key
+  * `USER_ID` - user id to generate jwt token
