@@ -66,6 +66,8 @@ To setup the google sheet members action, we the following secrets:
 https://docs.google.com/spreadsheets/d/SPREADSHEET_ID/edit?gid=SHEET_ID#gid=SHEET_ID
                                           ^^^^^^^
 ```
+>[!NOTE] We need to create a google sheet if one doesn't exist yet and **share** this sheet with the `GOOGLE_SERVICE_ACCOUNT_JSON.client_email`!
+
 * `GOOGLE_SERVICE_ACCOUNT_JSON` - This is just the json generated in google apis
 > [!NOTE]
 > We need to enable the [Google Sheets API](https://console.developers.google.com/apis/api/sheets.googleapis.com/overview)
