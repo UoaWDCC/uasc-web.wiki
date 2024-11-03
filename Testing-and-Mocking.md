@@ -24,7 +24,26 @@ We can use the emulator for firebase when doing jest testing, but prefer to play
 
 use `yarn firebase-test "jest <file name>"` to run a test that requires firestore or firebase auth. Note that file name should be the name not a path
 
+For testing the server files, you will unfortunately have to use these commands (TODO to make this easier):
+
+- `yarn firebase-test "jest --config=server/jest.config.endpoints.ts <file name>"`
+For anything **in** the `middleware` folder
+
+- `yarn firebase-test "jest --config=server/jest.config.server.ts <file name>"`
+For anything **outside** the `middleware` folder
+
 Steps for local testing, WIP to add to Wiki.
+## Testing
+### Testing _ALL_ endpoints:
+
+```
+yarn test-endpoints
+```
+
+### Testing _ALL_ services and other test files:
+```
+yarn test-server
+```
 
 # ngrock testing
 1. Start by [installing ngrock](https://ngrok.com/docs/getting-started/) and add the auth token provided in the dashboard. 
@@ -79,14 +98,3 @@ Go into the UASC project. Build->Authentication->Add user. Enter an email and pa
 Head over to Firebase Database->Data->Click the `users` collection->Add document->Set the Document ID as the UID and add a field called "membership" set it to "guest".
 
 
-## Testing
-### Testing endpoints:
-
-```
-yarn test-endpoints
-```
-
-### Testing other server scripts
-```
-yarn test-server
-```
