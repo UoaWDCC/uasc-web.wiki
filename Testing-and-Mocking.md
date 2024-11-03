@@ -27,7 +27,7 @@ use `yarn firebase-test "jest <file name>"` to run a test that requires firestor
 For testing the server files, you will unfortunately have to use these commands (TODO to make this easier):
 
 - `yarn firebase-test "jest --config=server/jest.config.endpoints.ts <file name>"`
-For anything **in** the `middleware` folder
+For anything **in** the `middleware` folder, i.e anything suffixed with `Controller.test.ts`
 
 - `yarn firebase-test "jest --config=server/jest.config.server.ts <file name>"`
 For anything **outside** the `middleware` folder
