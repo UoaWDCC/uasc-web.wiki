@@ -6,6 +6,8 @@ This project is no longer actively maintained by WDCC at UoA.
 
 The first step is to [prepare your development environment](https://github.com/UoaWDCC/uasc-web/wiki/Onboarding) (Very Important!)
 
+You should check out [deployment information](https://github.com/UoaWDCC/uasc-web/wiki/Deployment-Information) if you are wondering about how to check out the currently live versions (**both** staging and production)
+
 ## Tutorial Videos
 
 While the project isn't actively maintained, these tutorial videos may be helpful for development tasks (note: video quality varies):
