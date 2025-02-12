@@ -35,8 +35,8 @@ Will automatically be deployed on merge to master through [`deploy-server.stagin
 
 ## Production
 
-**Frontend**: https://uasc.pages.dev/ (Hosted on Cloudflare pages)
-- Available at https://uasc.co.nz
+**Frontend**: https://uasc.co.nz (Hosted on Cloudflare pages)
+- Contact WDCC for information about DNS config for the domain
 
 **Backend**: https://wdcc-uasc-api.fly.dev/
 
