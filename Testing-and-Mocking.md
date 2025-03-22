@@ -19,6 +19,8 @@ jest.mock('stripe', () => {
 ```
 
 ## Firebase Emulators
+>[!WARNING]
+> Common mistake! This applies to all endpoint testing but make sure you run `yarn dev-server` every time you add new routes or change their decorators otherwise you might get stuck debugging why you keep getting `404` while its spelt correctly!
 
 We can use the emulator for firebase when doing jest testing, but prefer to play with staging instance if testing manually
 
