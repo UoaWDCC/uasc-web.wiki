@@ -26,15 +26,21 @@ We can use the emulator for firebase when doing jest testing, but prefer to play
 
 use `yarn firebase-test "jest <file name>"` to run a test that requires firestore or firebase auth. Note that file name should be the name not a path
 
-For testing the server files, you will unfortunately have to use these commands (TODO to make this easier):
+For testing the server files (with firebase emulator)
 
-- `yarn firebase-test "jest --config=server/jest.config.endpoints.ts <file name>"`
-For anything **in** the `middleware` folder, i.e anything suffixed with `Controller.test.ts`
+### For anything **in** the `middleware` folder, i.e anything suffixed with `Controller.test.ts`
 
-- `yarn firebase-test "jest --config=server/jest.config.server.ts <file name>"`
-For anything **outside** the `middleware` folder
+```bash
+yarn test:controller <Controller Name e.g AdminController>
+```
 
-Steps for local testing, WIP to add to Wiki.
+### For anything **outside** the `middleware` folder
+
+```bash
+yarn test:service` <Service Name e.g UserController>
+```
+
+
 ## Testing
 ### Testing _ALL_ endpoints:
 
