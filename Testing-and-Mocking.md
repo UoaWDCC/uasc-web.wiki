@@ -2,7 +2,7 @@ We may need to mock some resources in cases that we do not want to continuously 
 
 ## Swagger compatiable timestamps
 
-You can run the script `yarn workspace server timestamp yyyy-mm-dd yyyy-mm-dd` (Format `startDate` then `endDate`) to get a timestamp that can be sent as a request body in swagger
+You can run the script `pnpm --prefix=server timestamp yyyy-mm-dd yyyy-mm-dd` (Format `startDate` then `endDate`) to get a timestamp that can be sent as a request body in swagger
 
 ## Stripe Example
 
@@ -20,24 +20,24 @@ jest.mock('stripe', () => {
 
 ## Firebase Emulators
 >[!WARNING]
-> Common mistake! This applies to all endpoint testing but make sure you run `yarn dev-server` every time you add new routes or change their decorators otherwise you might get stuck debugging why you keep getting `404` while its spelt correctly!
+> Common mistake! This applies to all endpoint testing but make sure you run `pnpm dev --filter server` every time you add new routes or change their decorators otherwise you might get stuck debugging why you keep getting `404` while its spelt correctly!
 
 We can use the emulator for firebase when doing jest testing, but prefer to play with staging instance if testing manually
 
-use `yarn firebase-test "jest <file name>"` to run a test that requires firestore or firebase auth. Note that file name should be the name not a path
+use `pnpm firebase-test "jest <file name>"` to run a test that requires firestore or firebase auth. Note that file name should be the name not a path
 
 For testing the server files (with firebase emulator)
 
 ### For anything **in** the `middleware` folder, i.e anything suffixed with `Controller.test.ts`
 
 ```bash
-yarn test:controller <Controller Name e.g AdminController>
+pnpm test:route <Controller Name e.g AdminController>
 ```
 
 ### For anything **outside** the `middleware` folder
 
 ```bash
-yarn test:service` <Service Name e.g UserController>
+pnpm test:service` <Service Name e.g UserController>
 ```
 
 
@@ -45,12 +45,12 @@ yarn test:service` <Service Name e.g UserController>
 ### Testing _ALL_ endpoints:
 
 ```
-yarn test-endpoints
+pnpm test:routes
 ```
 
 ### Testing _ALL_ services and other test files:
 ```
-yarn test-server
+pnpm test:server
 ```
 
 # ngrock testing
@@ -64,7 +64,7 @@ ngrok config add-authtoken <TOKEN>
 **Note:** Due to free ngrock account limitations, you **cannot** save the configuration but the request headers still work. 
 
 4. You can then start the tunel by clicking `Start a Tunnel`
-5. After starting the tunnel, copy the `Copy and paste the following into your terminal.` field and change the port to the server port(you can start the UASC server by running `yarn dev-server`). 
+5. After starting the tunnel, copy the `Copy and paste the following into your terminal.` field and change the port to the server port(you can start the UASC server by running `pnpm dev --filter server`). 
 6. Add the ngrock URL to the [stripe webhook dashboard](https://dashboard.stripe.com/test/webhooks/).
 7. Easier to follow steps as below !
 
@@ -89,7 +89,7 @@ which generates a webhook secret. You will need to place this secret under the `
 
 3. Start the server in another terminal
 ```
-yarn dev-server
+pnpm dev --filter server
 ```
 4. Trigger Stripe webhook events in another terminal
 ```
