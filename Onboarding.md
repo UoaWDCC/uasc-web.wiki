@@ -100,10 +100,10 @@ When testing the REST API [bearer](https://swagger.io/docs/specification/authent
 ![image](https://github.com/UoaWDCC/uasc-web/assets/100653148/ba4bbf9c-b011-479e-ad92-09b42ae64a99)
 ![image](https://github.com/UoaWDCC/uasc-web/assets/100653148/6b642b38-d3dc-4e6b-95e3-bc0fde6562cb)
 
-To get a token, run `pnpm --filter=server token <firebase-uid>` where `<firebase-uid>` is the user id of the user you want to sign in as (you can obtain from firebase console for the *staging* instance). 
+To get a token, run `pnpm --prefix=server token <firebase-uid>` where `<firebase-uid>` is the user id of the user you want to sign in as (you can obtain from firebase console for the *staging* instance). 
 
 >[!NOTE]
 >The above applies if you want to have a **non-admin** user
 
-Alternatively set the `USER_ID` key in `server/.env`and simply call `pnpm --filter=server token` to make the uid an admin by default, or call `pnpm --filter=server token <firebase-uid> admin` to sign in as an admin.
+Alternatively set the `USER_ID` key in `server/.env`and simply call `pnpm --prefix=server token` to make the uid an admin by default, or call `pnpm --prefix=server token <firebase-uid> admin` to sign in as an admin.
 
