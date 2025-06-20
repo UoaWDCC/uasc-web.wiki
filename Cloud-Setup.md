@@ -40,9 +40,20 @@ You only need to configure the name and IPv4 CIDR block, the rest can be left as
 
 By default security rules, the compute doesn't have access to the internet, and neither can you connect to it. 
 
-For an easier way to enable this, you can look at the following image below:
+For an easier way to enable this, you can look at the following image below (it is in the Network tab of the instance):
 
 <details>
   <summary>Expand</summary>
-  <img width="800" alt="image" src="https://github.com/user-attachments/assets/86eb12da-7f2c-45c0-a8d6-e9d2028dca65" />
+  <img width="800" alt="Screenshot 2025-06-20 at 11 08 40 PM" src="https://github.com/user-attachments/assets/833f9fc2-ef69-45e1-a372-9279668e7b30" />
+
+  You will then need to enable the HTTPs port (443) within the Security tab of the VNC's Subnet. 
+
+  <img width="800" alt="Screenshot 2025-06-20 at 11 10 42 PM" src="https://github.com/user-attachments/assets/38ab5a2b-4001-4924-98b5-d654411a1425" />
+
+  <img width="800" alt="Screenshot 2025-06-20 at 11 10 58 PM" src="https://github.com/user-attachments/assets/e3a21938-8ce7-403c-9b81-6e3446329d7b" />
+
+  To enable HTTPS:
+
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/ec26d5d1-440d-4d62-a86d-4d93a30c1518" />
+
 </details>
