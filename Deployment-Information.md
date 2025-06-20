@@ -29,7 +29,7 @@ Will automatically be deployed on merge to master through [`CD-Pipeline.yml`](ht
 
 ## Staging
 
-**Frontend**: https://uasc-ceebc.web.app/
+**Frontend**: https://staging.uasc.co.nz
 
 **Backend**: https://server-staging.uasc.co.nz
 
