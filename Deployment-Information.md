@@ -21,24 +21,24 @@ Deployment to production is done through workflows:
 
 ### Production
 
-You will have to dispatch [`deploy-server.production.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-server.production.yml) manually.
+You will have to dispatch [`CD-Pipeline.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/cd-pipeline.yml) manually with the correct environment set. 
 
 ### Staging
 
-Will automatically be deployed on merge to master through [`deploy-server.staging.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/deploy-server.staging.yml)
+Will automatically be deployed on merge to master through [`CD-Pipeline.yml`](https://github.com/UoaWDCC/uasc-web/actions/workflows/cd-pipeline.yml)
 
 ## Staging
 
 **Frontend**: https://uasc-ceebc.web.app/
 
-**Backend**: https://wdcc-uasc-api-staging.fly.dev/
+**Backend**: https://server-staging.uasc.co.nz
 
 ## Production
 
 **Frontend**: https://uasc.co.nz (Hosted on Cloudflare pages)
 - Contact WDCC for information about DNS config for the domain
 
-**Backend**: https://wdcc-uasc-api.fly.dev/
+**Backend**: https://server.uasc.co.nz
 
 >[!NOTE]
 >The status of the **production** API and Website can be monitored at https://stats.uptimerobot.com/df4pbd5X0c
